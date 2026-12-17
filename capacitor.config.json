@@ -1,0 +1,6 @@
+{
+  "appId": "com.kily7.fandian",
+  "appName": "饭点",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}

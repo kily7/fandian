@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#234b35" />
+    <meta
+      name="description"
+      content="把今天吃什么，交给饭点。管理你的菜品，发现一餐的灵感。"
+    />
+    <title>饭点 · 好好吃饭</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="饭点首页"
+        ><span class="brand-mark">饭</span
+        ><span>饭点<small>好好吃饭，慢慢生活</small></span></a
+      ><button id="account" class="quiet">游客 · 登录 ↗</button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <nav class="bottom-nav" aria-label="主要导航">
+      <button data-page="home" class="active"><span>◉</span>今天吃什么</button
+      ><button data-page="library"><span>▤</span>菜品库</button
+      ><button data-page="square"><span>◎</span>食光广场</button
+      ><button data-page="me"><span>♧</span>我的</button>
+    </nav>
+    <dialog id="modal">
+      <div id="modal-content"></div>
+      <button id="close-modal" class="close" aria-label="关闭弹窗">×</button>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

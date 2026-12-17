@@ -1,0 +1,31 @@
+{
+  "name": "fandian",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "dev": "node --env-file-if-exists=.env --watch server/index.js",
+    "test": "node --test",
+    "check": "node --check server/index.js && node --check server/app.js && node --check public/app.js",
+    "build": "node scripts/build.js",
+    "mobile:sync": "node --env-file-if-exists=.env scripts/build.js --native && cap sync",
+    "format": "prettier --write public server scripts test package.json capacitor.config.json",
+    "format:check": "prettier --check public server scripts test package.json capacitor.config.json"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/ios": "^7.6.11"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11",
+    "prettier": "^3.10.3"
+  },
+  "overrides": {
+    "tar": "^8.0.2"
+  }
+}
